@@ -18,7 +18,7 @@ bazel_dep(name = "bazel_skylib_gazelle_plugin", version = "1.9.2", dev_dependenc
 bazel_dep(name = "stardoc", version = "0.8.1", dev_dependency = True)
 
 # Use prebuilt protoc toolchains for Stardoc instead of compiling protoc locally.
-bazel_dep(name = "protobuf", version = "36.2", dev_dependency = True)
+bazel_dep(name = "protobuf", version = "37.0", dev_dependency = True)
 
 helm_configure = use_extension("@rules_helm//:extensions.bzl", "helm_configure")
 use_repo(helm_configure, "sh_helm_get_toolchains")
